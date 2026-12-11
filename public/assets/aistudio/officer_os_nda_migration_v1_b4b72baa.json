@@ -1,0 +1,728 @@
+{
+  "export_metadata": {
+    "format_version": "1.0",
+    "source_project": "NDA Preparation Project",
+    "destination_app": "OFFICER OS",
+    "exported_at": "2026-10-22T10:54:00+05:30",
+    "coverage": "Inspected current project instructions, visible recent conversation excerpts/summaries, saved context, semantic Library search snippets, and filenames of eight uploaded PDFs. Full historical transcripts and full PDF contents were not exhaustively inspected. This is a best-effort export, not a claim that all project history was exported."
+  },
+  "profile": {
+    "id": "profile_rishi_tiwari",
+    "type": "user_profile",
+    "preferred_name": "Rishi",
+    "full_name": "Rishi Narayan Tiwari",
+    "date_of_birth": {
+      "value": "2008-08-08",
+      "verification_status": "user-reported"
+    },
+    "age": {
+      "value": 18,
+      "as_of": null,
+      "verification_status": "user-reported; recalculate from DOB when needed"
+    },
+    "location": {
+      "value": "Rewa, Madhya Pradesh, India",
+      "verification_status": "user-reported"
+    },
+    "education": {
+      "board": "MP Board",
+      "class": 12,
+      "stream": "Commerce",
+      "status": "current status requires confirmation"
+    },
+    "academy": {
+      "name": "Lakshyaveer Defence Preparatory Academy",
+      "location": "Rewa",
+      "joined_on": "2026-10-13",
+      "demo_period": "one week offered",
+      "verification_status": "user-reported"
+    },
+    "communication_preferences": [
+      "Direct, concise, factual",
+      "Challenge weak assumptions and excuses; no automatic agreement or empty praise",
+      "Strict but fair accountability",
+      "When user writes English, show corrected sentence first, approximate accuracy percentage and subtle rose/cyan correction card where supported, then answer"
+    ],
+    "learning_preferences": [
+      "Start from basics",
+      "Explain before advanced questions",
+      "Use quizzes and timed tests",
+      "Check understanding before advancing",
+      "Track only demonstrated progress",
+      "Protect sleep and recovery"
+    ],
+    "verification_status": "compiled from available project context"
+  },
+  "goals": [
+    {
+      "id": "goal_nda_i_2027",
+      "type": "career_exam_goal",
+      "title": "Qualify NDA I 2027",
+      "priority": "primary",
+      "status": "current user-reported plan",
+      "success_criteria": [
+        "Qualify written exam",
+        "Prepare for subsequent selection stages"
+      ]
+    },
+    {
+      "id": "goal_secondary_exams",
+      "type": "career_exam_goal",
+      "title": "Prepare for secondary defence exams",
+      "priority": "secondary",
+      "exams": [
+        "SSC GD 2027",
+        "Agniveer Vayu intake 02/2027",
+        "Army Agniveer GD",
+        "Army Agniveer Clerk"
+      ],
+      "status": "user-reported; current eligibility and dates need verification"
+    },
+    {
+      "id": "goal_english",
+      "type": "learning_goal",
+      "title": "Improve English",
+      "status": "ongoing goal"
+    },
+    {
+      "id": "goal_physical",
+      "type": "fitness_goal",
+      "title": "Maintain defence physical training",
+      "focus": [
+        "running",
+        "physical readiness"
+      ],
+      "status": "ongoing goal"
+    }
+  ],
+  "exams": [
+    {
+      "id": "exam_nda_i_2027",
+      "type": "exam",
+      "title": "NDA I 2027",
+      "status": "primary target",
+      "date": null,
+      "date_status": "unknown; official schedule not checked",
+      "subjects": [
+        "Mathematics",
+        "GAT"
+      ],
+      "verification_status": "user-reported"
+    },
+    {
+      "id": "exam_nda_ii_2026",
+      "type": "exam",
+      "title": "NDA II 2026",
+      "status": "historical; user reported taking it for experience",
+      "date": "2026-09-13",
+      "verification_status": "historical reported date, not independently verified"
+    },
+    {
+      "id": "exam_vayu_022027",
+      "type": "exam",
+      "title": "Agniveer Vayu intake 02/2027 Phase-I",
+      "status": "historical reported result summary",
+      "date": "2026-09-21",
+      "reported_result": {
+        "English": {
+          "total": 20,
+          "right": 0,
+          "wrong": 20
+        },
+        "RAGA": {
+          "total": 30,
+          "right": 0,
+          "wrong": 11,
+          "unattempted": 19
+        },
+        "overall": {
+          "total": 50,
+          "right": 0,
+          "wrong": 31,
+          "unattempted": 19,
+          "net_score": 0.0
+        }
+      },
+      "verification_status": "user-reported, not independently verified"
+    },
+    {
+      "id": "exam_ssc_gd_2027",
+      "type": "exam",
+      "title": "SSC GD 2027",
+      "status": "secondary target",
+      "date": null,
+      "verification_status": "user-reported; official notice not checked"
+    },
+    {
+      "id": "exam_army_gd",
+      "type": "exam",
+      "title": "Army Agniveer GD",
+      "status": "secondary target; 2026 references are historical",
+      "date": null
+    },
+    {
+      "id": "exam_army_clerk",
+      "type": "exam",
+      "title": "Army Agniveer Clerk",
+      "status": "secondary target",
+      "date": null
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subject_maths",
+      "type": "subject",
+      "title": "NDA Mathematics",
+      "priority": "highest",
+      "current_level": "foundation weak, user-reported"
+    },
+    {
+      "id": "subject_english",
+      "type": "subject",
+      "title": "English",
+      "priority": "high",
+      "current_level": "improvement goal; baseline unavailable"
+    },
+    {
+      "id": "subject_gat",
+      "type": "subject",
+      "title": "General Ability Test",
+      "priority": "high",
+      "components": [
+        "English",
+        "General Knowledge"
+      ]
+    },
+    {
+      "id": "subject_physical",
+      "type": "subject",
+      "title": "Physical training",
+      "priority": "high",
+      "focus": [
+        "running",
+        "defence physical readiness"
+      ]
+    }
+  ],
+  "syllabus_topics": [
+    {
+      "id": "topic_sets",
+      "type": "syllabus_topic",
+      "title": "Sets, subsets and supersets",
+      "subject_id": "subject_maths",
+      "status": "in class; mastery unconfirmed"
+    },
+    {
+      "id": "topic_logs",
+      "type": "syllabus_topic",
+      "title": "Logarithms",
+      "subject_id": "subject_maths",
+      "status": "class reportedly completed; relearn from basics"
+    },
+    {
+      "id": "topic_cell",
+      "type": "syllabus_topic",
+      "title": "Biology: The Cell",
+      "subject_id": "subject_gat",
+      "status": "material uploaded; completion unknown"
+    },
+    {
+      "id": "topic_biomolecules",
+      "type": "syllabus_topic",
+      "title": "Biology: Biomolecules",
+      "subject_id": "subject_gat",
+      "status": "material uploaded; completion unknown"
+    },
+    {
+      "id": "topic_polity",
+      "type": "syllabus_topic",
+      "title": "Indian Polity",
+      "subject_id": "subject_gat",
+      "status": "Parts 1 and 2 uploaded; completion unknown"
+    }
+  ],
+  "study_plans": [
+    {
+      "id": "plan_academy_oct2026",
+      "type": "study_plan",
+      "title": "Reported Lakshyaveer weekday schedule",
+      "status": "planned/reported; adherence not confirmed",
+      "schedule": [
+        {
+          "activity": "Physical academy",
+          "start": "05:00",
+          "end": "08:00"
+        },
+        {
+          "activity": "Library self-study",
+          "start": "09:00",
+          "end": "13:00"
+        },
+        {
+          "activity": "Coaching",
+          "start": "14:00",
+          "end": "19:00",
+          "notes": "Approximately two hours Maths followed by GAT"
+        }
+      ],
+      "notes": [
+        "Reported home departure 04:00",
+        "Commute approximately 30 km each way",
+        "At least one coaching test reportedly every Saturday",
+        "Course planned for six months"
+      ]
+    },
+    {
+      "id": "plan_sept2026",
+      "type": "study_plan",
+      "title": "Earlier daily routine",
+      "status": "historical plan",
+      "schedule": [
+        {
+          "activity": "Physical academy",
+          "start": "05:00",
+          "end": "08:00"
+        },
+        {
+          "activity": "Library",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "activity": "Help mother",
+          "start": "17:00",
+          "end": "19:00"
+        },
+        {
+          "activity": "Evening study",
+          "start": "20:30",
+          "end": null
+        }
+      ]
+    }
+  ],
+  "study_sessions": [
+    {
+      "id": "session_sets_lesson1",
+      "type": "study_session",
+      "title": "NDA Maths Sets Lesson 1 answer submission",
+      "date": null,
+      "topic_id": "topic_sets",
+      "answers": {
+        "Q1": "b",
+        "Q2": "b"
+      },
+      "grading_status": "not available in excerpt",
+      "mastery_status": "not established",
+      "source_reference": "MATHMATICS conversation, 2026-10-14"
+    }
+  ],
+  "assessment_results": [
+    {
+      "id": "assessment_vayu_reported",
+      "type": "assessment_result",
+      "title": "Agniveer Vayu Phase-I reported answer-key summary",
+      "date": "2026-09-21",
+      "scores": {
+        "English": {
+          "total_questions": 20,
+          "correct": 0,
+          "wrong": 20
+        },
+        "RAGA": {
+          "total_questions": 30,
+          "correct": 0,
+          "wrong": 11,
+          "unattempted": 19
+        },
+        "overall": {
+          "total_questions": 50,
+          "correct": 0,
+          "wrong": 31,
+          "unattempted": 19,
+          "net_score": 0.0
+        }
+      },
+      "verification_status": "user-reported, not independently verified"
+    },
+    {
+      "id": "assessment_gat_key",
+      "type": "assessment_material",
+      "title": "GAT-MOCK-B answer key; not a candidate score",
+      "questions": 150,
+      "marking_as_printed": "4 marks each, -1/3 negative marking",
+      "sections": [
+        "English Q1-50",
+        "Polity Q51-95",
+        "Biology Q96-150"
+      ],
+      "notes": "Answer key/explanatory snippets found; no candidate response sheet or score identified."
+    }
+  ],
+  "weak_topics": [
+    {
+      "id": "weak_maths",
+      "type": "weak_topic",
+      "title": "Mathematics fundamentals",
+      "subject_id": "subject_maths",
+      "evidence": "Project instructions explicitly say Maths foundation is weak.",
+      "severity": "high"
+    },
+    {
+      "id": "weak_logs",
+      "type": "weak_topic",
+      "title": "Logarithms",
+      "subject_id": "subject_maths",
+      "evidence": "Class reportedly completed it, but user needs basics.",
+      "severity": "high"
+    },
+    {
+      "id": "weak_sets",
+      "type": "weak_topic",
+      "title": "Sets, subsets and supersets",
+      "subject_id": "subject_maths",
+      "evidence": "Class nearly completed topic; mastery unconfirmed.",
+      "severity": "high"
+    }
+  ],
+  "revision_items": [
+    {
+      "id": "revision_logs",
+      "type": "revision_item",
+      "title": "Relearn logarithms from basics",
+      "topic_id": "topic_logs",
+      "status": "needed",
+      "schedule": null
+    },
+    {
+      "id": "revision_sets",
+      "type": "revision_item",
+      "title": "Verify sets fundamentals before advancing",
+      "topic_id": "topic_sets",
+      "status": "needed",
+      "schedule": null,
+      "reason": "Do not infer mastery from class completion or answer letters"
+    }
+  ],
+  "learning_materials": [
+    {
+      "id": "material_gat_uploaded",
+      "type": "learning_material",
+      "title": "GAT Mock 150Q Answer Key",
+      "filename": "GAT_Mock_150Q_Answer_Key (1).pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "listed in upload context; full content not extracted"
+    },
+    {
+      "id": "material_biomolecules",
+      "type": "learning_material",
+      "title": "Biomolecules",
+      "filename": "Biomolecules.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "full content not extracted"
+    },
+    {
+      "id": "material_cell_pdf",
+      "type": "learning_material",
+      "title": "Biology Chapter 1: The Cell",
+      "filename": "Biology_Ch1_The_Cell_261008_171015.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "full content not extracted"
+    },
+    {
+      "id": "material_polity1",
+      "type": "learning_material",
+      "title": "Polity Part 1",
+      "filename": "Polity Part 1.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "full content not extracted"
+    },
+    {
+      "id": "material_biology_cdsnda",
+      "type": "learning_material",
+      "title": "Biology for CDS/NDA",
+      "filename": "Biology for CDSNDA_260812_124430.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "full content not extracted"
+    },
+    {
+      "id": "material_polity2",
+      "type": "learning_material",
+      "title": "Polity Part 2",
+      "filename": "Polity Part 2.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "full content not extracted"
+    },
+    {
+      "id": "material_timestamp",
+      "type": "learning_material",
+      "title": "Timestamp-named PDF",
+      "filename": "2026-10-17 12-56-27.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "subject/content unknown"
+    },
+    {
+      "id": "material_document",
+      "type": "learning_material",
+      "title": "Document",
+      "filename": "Document.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "subject/content unknown"
+    },
+    {
+      "id": "material_gat_b_library",
+      "type": "learning_material",
+      "title": "GAT-MOCK-B Answer Key",
+      "filename": "GAT_MOCK_B_Answer_Key.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "separate Library result; equivalence unconfirmed",
+      "source_reference": "turn2file24"
+    },
+    {
+      "id": "material_nda_test1",
+      "type": "learning_material",
+      "title": "NDA GAT Test 1",
+      "filename": "NDA-GAT-TEST1.pdf",
+      "format": "application/pdf",
+      "content_in_export": false,
+      "status": "metadata found; content not fully inspected",
+      "source_reference": "turn2file25"
+    }
+  ],
+  "practice_questions": [
+    {
+      "id": "practice_sets_answers",
+      "type": "practice_question_record",
+      "title": "Sets Lesson 1 submitted answers",
+      "questions_text": null,
+      "answers_submitted": {
+        "Q1": "b",
+        "Q2": "b"
+      },
+      "correct_answers": null,
+      "status": "question text and grading unavailable; correctness unknown",
+      "source_reference": "MATHMATICS conversation, 2026-10-14"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_academy_demo",
+      "type": "task",
+      "title": "Evaluate academy during demo week",
+      "status": "requested workflow; completion unknown",
+      "due_date": null,
+      "steps": [
+        "Assess teaching clarity and Maths support",
+        "Check timetable and commute feasibility",
+        "Review Saturday test quality and feedback",
+        "Decide whether to commit based on evidence"
+      ]
+    },
+    {
+      "id": "task_test_analysis",
+      "type": "task",
+      "title": "Analyse Saturday coaching tests",
+      "status": "recurring workflow requested; tracker unconfirmed",
+      "steps": [
+        "Record score and correct/wrong/unattempted counts",
+        "Tag errors by topic",
+        "Assign corrective practice",
+        "Schedule revision"
+      ]
+    },
+    {
+      "id": "task_official_dates",
+      "type": "task",
+      "title": "Verify official dates and eligibility",
+      "status": "needed before deadline planning",
+      "steps": [
+        "Check official notification for each target exam",
+        "Confirm current eligibility rules"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "id": "pref_strict",
+      "type": "preference",
+      "title": "Strict but fair accountability",
+      "value": "Challenge excuses; never fabricate progress."
+    },
+    {
+      "id": "pref_basics",
+      "type": "preference",
+      "title": "Foundations-first teaching",
+      "value": "Explain basics and check understanding before advancing."
+    },
+    {
+      "id": "pref_evidence",
+      "type": "preference",
+      "title": "Evidence-based tracking",
+      "value": "Plans and uploaded files are not proof of completion or mastery."
+    },
+    {
+      "id": "pref_recovery",
+      "type": "preference",
+      "title": "Protect sleep and recovery",
+      "value": "Do not recommend unsustainable schedules."
+    },
+    {
+      "id": "pref_english",
+      "type": "preference",
+      "title": "English correction format",
+      "value": "Corrected sentence first, approximate accuracy percentage, subtle correction styling where supported, then answer."
+    }
+  ],
+  "projects": [
+    {
+      "id": "project_mission_officer",
+      "type": "project",
+      "title": "Mission Officer",
+      "purpose": "NDA preparation, defence exam planning, physical training and progress tracking",
+      "status": "ongoing context"
+    },
+    {
+      "id": "project_officer_os",
+      "type": "project",
+      "title": "OFFICER OS migration",
+      "purpose": "Transfer preparation context to personal app",
+      "status": "current task"
+    }
+  ],
+  "important_decisions": [
+    {
+      "id": "decision_nda_primary",
+      "type": "decision",
+      "title": "NDA I 2027 is primary target",
+      "decision": "Prioritise NDA I 2027; other defence exams remain secondary.",
+      "status": "current plan as reported"
+    },
+    {
+      "id": "decision_math_basics",
+      "type": "decision",
+      "title": "Rebuild Maths foundation",
+      "decision": "Teach Sets and Logarithms from basics; do not advance based only on class completion.",
+      "status": "current teaching approach"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "source_instructions",
+      "type": "source_reference",
+      "title": "Mission Officer project instructions",
+      "source_kind": "project context",
+      "accessible_content": "Visible instructions only",
+      "full_history_available": false
+    },
+    {
+      "id": "source_math_chat",
+      "type": "source_reference",
+      "title": "MATHMATICS conversation, 2026-10-14",
+      "source_kind": "recent excerpt",
+      "accessible_content": "Title and short excerpt only",
+      "full_history_available": false
+    },
+    {
+      "id": "source_saved_context",
+      "type": "source_reference",
+      "title": "Saved user context and recent summaries",
+      "source_kind": "memory context",
+      "accessible_content": "Selected facts and summaries only",
+      "full_history_available": false
+    },
+    {
+      "id": "source_gat_b",
+      "type": "source_reference",
+      "title": "GAT_MOCK_B_Answer_Key.pdf",
+      "source_kind": "Library PDF",
+      "file_id": "file_000000007c2881f4a6de143d361b869a",
+      "citation_marker": "turn2file24",
+      "accessible_content": "Search snippets only"
+    },
+    {
+      "id": "source_gat_test1",
+      "type": "source_reference",
+      "title": "NDA-GAT-TEST1.pdf",
+      "source_kind": "Library PDF",
+      "file_id": "file_00000000b26081f492615cc808eef291",
+      "citation_marker": "turn2file25",
+      "accessible_content": "Metadata only"
+    }
+  ],
+  "unverified_items": [
+    {
+      "id": "unverified_nda_date",
+      "type": "unverified_item",
+      "title": "Official NDA I 2027 date and deadline",
+      "reason": "Official notification not checked",
+      "recommended_action": "Verify UPSC notification"
+    },
+    {
+      "id": "unverified_eligibility",
+      "type": "unverified_item",
+      "title": "Eligibility for target exams",
+      "reason": "Current official rules not checked",
+      "recommended_action": "Verify each exam separately"
+    },
+    {
+      "id": "unverified_adherence",
+      "type": "unverified_item",
+      "title": "Actual adherence to academy timetable",
+      "reason": "A plan is not attendance evidence"
+    },
+    {
+      "id": "unverified_mock_score",
+      "type": "unverified_item",
+      "title": "GAT mock score",
+      "reason": "Answer key found but candidate responses/score not identified"
+    },
+    {
+      "id": "unverified_sets_grading",
+      "type": "unverified_item",
+      "title": "Correctness of Sets Lesson 1 answers",
+      "reason": "Question text and grading unavailable"
+    }
+  ],
+  "conflicts_to_resolve": [
+    {
+      "id": "conflict_routine",
+      "type": "conflict",
+      "title": "Older and newer study routines differ",
+      "details": "Older: library 09:00-14:00, evening study around 20:30. Newer: library 09:00-13:00, coaching 14:00-19:00. Confirm actual routine."
+    },
+    {
+      "id": "conflict_dates",
+      "type": "conflict",
+      "title": "Historical 2026 dates versus 2027 targets",
+      "details": "September 2026 dates are historical reports, not upcoming deadlines."
+    },
+    {
+      "id": "conflict_gat_files",
+      "type": "conflict",
+      "title": "GAT file identity unclear",
+      "details": "Uploaded GAT_Mock_150Q_Answer_Key (1).pdf differs from Library GAT_MOCK_B_Answer_Key.pdf and NDA-GAT-TEST1.pdf; equivalence unknown."
+    },
+    {
+      "id": "conflict_age",
+      "type": "conflict",
+      "title": "Age is time-sensitive",
+      "details": "DOB reported as 2008-08-08 and age 18; calculate from DOB and current date."
+    }
+  ],
+  "import_notes": {
+    "id_strategy": "Stable descriptive IDs; use upsert by id. Preserve source references to prevent duplicates.",
+    "unknown_values": "Unknown values use null; null is not zero or false.",
+    "completion_semantics": "Do not mark a chapter complete because it appeared in a plan or a file was uploaded.",
+    "file_transfer": "PDF binaries are not embedded; transfer separately and link by filename plus checksum or app-generated ID.",
+    "official_exam_data": "No official exam pattern/marking scheme independently verified. GAT mock marking is only what the mock answer key states."
+  }
+}

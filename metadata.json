@@ -1,0 +1,6 @@
+{
+  "name": "OFFICER OS — Personal Command Center",
+  "description": "An aviation-cockpit personal command system tailored for NDA I 2027 preparation, E.D.I.T.H. AI Core, Operation Apex physical transformation, and defence fitness tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
